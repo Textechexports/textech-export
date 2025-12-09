@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TexTech International | Sustainable Textile Export from Pakistan</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* === BLUE THEME COLOR PALETTE === */
+        :root {
+            --primary-blue: #1a365d;
+            --secondary-blue: #2d5aa0;
+            --accent-blue: #4299e1;
+            --light-blue: #ebf8ff;
+            --dark-blue: #0a2540;
+            --text-dark: #2d3748;
+            --text-light: #718096;
+            --white: #ffffff;
+            --gray-light: #f7fafc;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        /* === BASE STYLES === */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h1, h2, h3, h4 {
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            position: relative;
+            margin-bottom: 50px;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--accent-blue);
+            border-radius: 2px;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+        }
+
+        p {
+            color: var(--text-light);
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            background: var(--secondary-blue);
+            color: var(--white);
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn:hover {
+            background: var(--primary-blue);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--secondary-blue);
+            color: var(--secondary-blue);
+        }
+
+        .btn-outline:hover {
+            background: var(--secondary-blue);
+            color: var(--white);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--accent-blue);
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        /* === HEADER & NAVIGATION === */
+        header {
+            background: var(--white);
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-blue);
+        }
+
+        .logo-text span {
+            color: var(--accent-blue);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 40px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary-blue);
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-blue);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-blue);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            cursor: pointer;
+        }
+
+        /* === HERO SECTION === */
+        .hero {
+            background: linear-gradient(135deg, var(--light-blue) 0%, var(--white) 100%);
+            padding: 180px 0 100px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="%231a365d" opacity="0.05"/></svg>');
+            background-size: cover;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            margin-bottom: 25px;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        /* === SERVICES SECTION === */
+        .services {
+            background: var(--gray-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid var(--accent-blue);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            color: var(--secondary-blue);
+            margin-bottom: 25px;
+        }
+
+        /* === PRODUCTS SECTION === */
+        .products-filter {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            padding: 10px 25px;
+            background: var(--white);
+            border: 2px solid var(--light-blue);
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--secondary-blue);
+            color: var(--white);
+            border-color: var(--secondary-blue);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-img {
+            height: 220px;
+            background: var(--light-blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary-blue);
+            font-size: 4rem;
+        }
+
+        .product-content {
+            padding: 25px;
+        }
+
+        .product-features {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .product-features li {
+            padding: 5px 0;
+            color: var(--text-light);
+        }
+
+        .product-features li i {
+            color: var(--accent-blue);
+            margin-right: 10px;
+        }
+
+        /* === ABOUT SECTION === */
+        .about {
+            background: linear-gradient(to right, var(--white) 50%, var(--light-blue) 50%);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .stat-box {
+            text-align: center;
+            padding: 25px;
+            background: var(--white);
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--secondary-blue);
+            display: block;
+        }
+
+        .stat-text {
+            color: var(--text-light);
+            font-size: 1rem;
+        }
+
+        /* === CONTACT SECTION === */
+        .contact {
+            background: var(--gray-light);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--secondary-blue);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.5rem;
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--primary-blue);
+            font-weight: 600;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #e2e8f0;
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: border 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-blue);
+        }
+
+        /* === FOOTER === */
+        footer {
+            background: var(--primary-blue);
+            color: var(--white);
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h4 {
+            color: var(--white);
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: #cbd5e0;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--white);
+            font-size: 1.2rem;
+            transition: background 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            background: var(--accent-blue);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #cbd5e0;
+            font-size: 0.9rem;
+        }
+
+        /* === RESPONSIVE DESIGN === */
+        @media (max-width: 992px) {
+            h1 { font-size: 2.8rem; }
+            h2 { font-size: 2.2rem; }
+            
+            .about-content,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .about {
+                background: var(--white);
+            }
+            
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .nav-links li {
+                margin: 15px 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .hero::before {
+                display: none;
+            }
+        }
+
+        @media (max-width: 576px) {
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.8rem; }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-stats {
+                grid-template-columns: 1fr;
+            }
+            
+            section {
+                padding: 60px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-text">TexTech<span>International</span></div>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Premium Sustainable Textile Export from Pakistan</h1>
+                <p>TexTech International connects global markets with Pakistan's textile excellence. We specialize in high-quality, eco-friendly cloth bag manufacturing and export with competitive pricing and reliable delivery.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn">Request Quote</a>
+                    <a href="#products" class="btn btn-outline">View Products</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <div class="container">
+            <p class="section-subtitle">Our Services</p>
+            <h2>Comprehensive Textile Solutions</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe-asia"></i>
+                    </div>
+                    <h3>International Export</h3>
+                    <p>End-to-end export management including documentation, shipping, and customs clearance to worldwide destinations.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Sustainable Manufacturing</h3>
+                    <p>ECO-friendly cloth bag production using sustainable materials and processes to reduce environmental impact.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Custom Branding</h3>
+                    <p>Private label solutions with custom printing, embroidery, and packaging to match your brand identity.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck-loading"></i>
+                    </div>
+                    <h3>Bulk Order Fulfillment</h3>
+                    <p>High-volume manufacturing capabilities with MOQ starting from 5,000 units and scalable production capacity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products" id="products">
+        <div class="container">
+            <p class="section-subtitle">Our Products</p>
+            <h2>Premium Cloth Bag Collection</h2>
+            
+            <div class="products-filter" id="productFilter">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="cotton">Cotton Bags</button>
+                <button class="filter-btn" data-filter="jute">Jute Bags</button>
+                <button class="filter-btn" data-filter="canvas">Canvas Bags</button>
+                <button class="filter-btn" data-filter="custom">Custom Orders</button>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div>
+                    <p class="section-subtitle">About Us</p>
+                    <h2>Trusted Textile Export Partner</h2>
+                    <p>TexTech International is a family-owned manufacturing and export business based in Karachi, Pakistan. With decades of experience in textile production, we've built a reputation for quality, reliability, and sustainable practices.</p>
+                    <p>Our mission is to provide international clients with premium cloth bag solutions while promoting environmental responsibility through reduced plastic usage.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-box">
+                            <span class="stat-number" id="clientsCount">0</span>
+                            <span class="stat-text">International Clients</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number" id="ordersCount">0</span>
+                            <span class="stat-text">Orders Completed</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number" id="productsCount">0</span>
+                            <span class="stat-text">Product Variants</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number" id="countriesCount">0</span>
+                            <span class="stat-text">Countries Served</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3>Why Choose TexTech?</h3>
+                    <ul class="product-features">
+                        <li><i class="fas fa-check-circle"></i> Direct manufacturer - no middlemen</li>
+                        <li><i class="fas fa-check-circle"></i> Competitive FOB Karachi pricing</li>
+                        <li><i class="fas fa-check-circle"></i> 30-day standard production time</li>
+                        <li><i class="fas fa-check-circle"></i> Quality control at every stage</li>
+                        <li><i class="fas fa-check-circle"></i> Custom branding options available</li>
+                        <li><i class="fas fa-check-circle"></i> Sustainable & eco-friendly materials</li>
+                        <li><i class="fas fa-check-circle"></i> English-speaking support team</li>
+                        <li><i class="fas fa-check-circle"></i> Reliable international shipping partners</li>
+                    </ul>
+                    
+                    <a href="#contact" class="btn" style="margin-top: 30px;">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <p class="section-subtitle">Contact Us</p>
+            <h2>Start Your Export Journey</h2>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Ready to source sustainable cloth bags from Pakistan? Contact us for quotes, samples, or partnership inquiries.</p>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Our Location</h4>
+                            <p>Karachi, Pakistan<br>Textile Export Zone</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Phone Number</h4>
+                            <p>+92 300 1234567<br>Mon-Fri, 9AM-6PM PKT</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email Address</h4>
+                            <p>info@textechinternational.com<br>export@textechinternational.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>WhatsApp Business</h4>
+                            <p>+92 300 1234567<br>Quick responses</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Request a Quote</h3>
+                    <form id="quoteForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" class="form-control" required placeholder="Your name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Company Name</label>
+                            <input type="text" id="company" class="form-control" placeholder="Your company">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" class="form-control" required placeholder="your@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="+country code number">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="product">Product Interest</label>
+                            <select id="product" class="form-control">
+                                <option value="">Select product type</option>
+                                <option value="cotton">Cotton Grocery Bags</option>
+                                <option value="jute">Jute Shopping Bags</option>
+                                <option value="canvas">Canvas Tote Bags</option>
+                                <option value="custom">Custom Design</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="quantity">Estimated Quantity</label>
+                            <select id="quantity" class="form-control">
+                                <option value="">Select quantity range</option>
+                                <option value="5k-10k">5,000 - 10,000 units</option>
+                                <option value="10k-25k">10,000 - 25,000 units</option>
+                                <option value="25k-50k">25,000 - 50,000 units</option>
+                                <option value="50k+">50,000+ units</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Additional Requirements</label>
+                            <textarea id="message" class="form-control" rows="4" placeholder="Tell us about your specific needs, branding requirements, timeline, etc."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn" style="width: 100%;">Submit Quote Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>TexTech International</h4>
+                    <p>Leading sustainable textile export from Pakistan. Quality cloth bag manufacturing for global markets.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Our Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="#products">Cotton Grocery Bags</a></li>
+                        <li><a href="#products">Jute Shopping Bags</a></li>
+                        <li><a href="#products">Canvas Tote Bags</a></li>
+                        <li><a href="#products">Custom Branded Bags</a></li>
+                        <li><a href="#products">ECO-Friendly Packaging</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Export Information</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">MOQ: 5,000+ units</a></li>
+                        <li><a href="#">Lead Time: 25-30 days</a></li>
+                        <li><a href="#">FOB Karachi</a></li>
+                        <li><a href="#">Payment Terms</a></li>
+                        <li><a href="#">Shipping Methods</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2024 TexTech International. All rights reserved. | Sustainable Textile Export from Pakistan</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+
+        // Product Data
+        const products = [
+            {
+                id: 1,
+                name: "Premium Cotton Grocery Bag",
+                category: "cotton",
+                description: "100% cotton reusable grocery bag with reinforced handles.",
+                features: ["14x16x5 inches", "Natural cotton", "Reinforced stitching", "Carry weight: 15kg"],
+                icon: "fas fa-shopping-bag"
+            },
+            {
+                id: 2,
+                name: "ECO Jute Shopping Bag",
+                category: "jute",
+                description: "Sustainable jute bag with natural fiber texture and durability.",
+                features: ["16x14x6 inches", "100% natural jute", "ECO-friendly", "Biodegradable"],
+                icon: "fas fa-leaf"
+            },
+            {
+                id: 3,
+                name: "Heavy Duty Canvas Tote",
+                category: "canvas",
+                description: "Durable canvas tote bag for retail and promotional use.",
+                features: ["18x15x7 inches", "300 GSM canvas", "Double stitching", "Washable"],
+                icon: "fas fa-briefcase"
+            },
+            {
+                id: 4,
+                name: "Custom Printed Cotton Bag",
+                category: "custom",
+                description: "Custom branding with screen printing or embroidery options.",
+                features: ["Custom sizes", "Brand printing", "Color options", "Logo placement"],
+                icon: "fas fa-print"
+            },
+            {
+                id: 5,
+                name: "Organic Cotton Produce Bag",
+                category: "cotton",
+                description: "Breathable organic cotton bags for fruits and vegetables.",
+                features: ["Mesh design", "Organic certified", "Drawstring closure", "Lightweight"],
+                icon: "fas fa-apple-alt"
+            },
+            {
+                id: 6,
+                name: "Laminated Jute Bag",
+                category: "jute",
+                description: "Water-resistant jute bag with inner lining for durability.",
+                features: ["Water resistant", "Inner lining", "Zipper closure", "Multiple pockets"],
+                icon: "fas fa-umbrella"
+            }
+        ];
+
+        // Product Filtering
+        const productFilter = document.getElementById('productFilter');
+        const productsGrid = document.getElementById('productsGrid');
+        
+        function renderProducts(filter = 'all') {
+            productsGrid.innerHTML = '';
+            
+            const filteredProducts = filter === 'all' 
+                ? products 
+                : products.filter(product => product.category === filter);
+            
+            filteredProducts.forEach(product => {
+                const productCard = document.createElement('div');
+                productCard.className = 'product-card';
+                productCard.innerHTML = `
+                    <div class="product-img">
+                        <i class="${product.icon}"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>${product.name}</h3>
+                        <p>${product.description}</p>
+                        <ul class="product-features">
+                            ${product.features.map(feature => `<li><i class="fas fa-check"></i> ${feature}</li>`).join('')}
+                        </ul>
+                        <a href="#contact" class="btn" style="margin-top: 15px;">Request Sample</a>
+                    </div>
+                `;
+                productsGrid.appendChild(productCard);
+            });
+        }
+        
+        // Initialize products
+        renderProducts();
+        
+        // Add event listeners to filter buttons
+        document.querySelectorAll('.filter-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                // Update active button
+                document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                // Filter products
+                const filter = button.getAttribute('data-filter');
+                renderProducts(filter);
+            });
+        });
+
+        // Animated Counter for Stats
+        function animateCounter(elementId, targetValue, duration = 2000) {
+            const element = document.getElementById(elementId);
+            const increment = targetValue / (duration / 16); // 60fps
+            let current = 0;
+            
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= targetValue) {
+                    element.textContent = targetValue.toLocaleString();
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current).toLocaleString();
+                }
+            }, 16);
+        }
+
+        // Start counters when about section is in view
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.3
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter('clientsCount', 150);
+                    animateCounter('ordersCount', 420);
+                    animateCounter('productsCount', 25);
+                    animateCounter('countriesCount', 12);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe about section
+        const aboutSection = document.getElementById('about');
+        observer.observe(aboutSection);
+
+        // Form Submission
+        const quoteForm = document.getElementById('quoteForm');
+        quoteForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const product = document.getElementById('product').value;
+            
+            // Simple validation
+            if (!name || !email) {
+                alert('Please fill in required fields (Name and Email)');
+                return;
+            }
+            
+            // In a real application, you would send this data to a server
+            // For now, we'll just show a confirmation message
+            alert(`Thank you ${name}! Your quote request has been received. We will contact you at ${email} within 24 hours.`);
+            
+            // Reset form
+            quoteForm.reset();
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(target
